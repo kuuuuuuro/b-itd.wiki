@@ -1,4 +1,1 @@
 ## * きまりごと
-・wiki
-・wiki
-・wiki
