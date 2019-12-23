@@ -1,4 +1,4 @@
-Welcome to the test2 wiki!
+## * きまりごと
 ・wiki
 ・wiki
 ・wiki
